@@ -1,0 +1,4 @@
+name,purchase_price,down_payment_percent,interest_rate_percent,loan_years,monthly_rent,property_tax_monthly,insurance_monthly,maintenance_monthly,hoa_monthly,vacancy_percent,closing_costs,rehab_costs
+Maple Duplex,365000,20,7.1,30,3350,390,145,250,0,5,8500,12000
+Oak Street Condo,242000,20,6.9,30,2100,255,95,160,240,5,5500,3000
+Pine Starter Home,298000,20,7.25,30,2500,315,120,220,0,6,7000,9000
