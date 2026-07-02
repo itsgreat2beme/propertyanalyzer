@@ -1,6 +1,17 @@
 # Real Estate Property Analyzer
 
+[![Tests](https://github.com/itsgreat2beme/propertyanalyzer/actions/workflows/tests.yml/badge.svg)](https://github.com/itsgreat2beme/propertyanalyzer/actions/workflows/tests.yml)
+
 A small Python command-line tool for comparing rental property investments.
+It helps investors quickly screen rental deals by turning price, rent, financing,
+and monthly costs into cash flow and return metrics.
+
+## Why it is useful
+
+- Compare multiple properties from a CSV file
+- Rank deals by cash-on-cash ROI
+- Estimate mortgage payment, expenses, cash flow, cap rate, and rent-to-price ratio
+- Run locally with Python only, no paid APIs or setup required
 
 It estimates:
 
@@ -16,6 +27,16 @@ It estimates:
 
 ```bash
 python3 property_analyzer.py --csv sample_properties.csv
+```
+
+Example output:
+
+```text
+Property                 Cash Flow/mo   Cap Rate   Cash ROI  Rent/Price   Cash Needed
+--------------------------------------------------------------------------------------
+Maple Duplex           $          435      7.88%      5.59%       0.92% $      93,500
+Pine Starter Home      $           69      6.83%      1.09%       0.84% $      75,600
+Oak Street Condo       $          -30      6.17%     -0.63%       0.87% $      56,900
 ```
 
 Analyze one property directly:
@@ -63,3 +84,8 @@ PYTHONPATH=. python3 -m unittest discover -s tests
 ```
 
 This is an educational estimator, not financial advice. Verify inputs, taxes, financing, and local costs before making an investment decision.
+
+## Ways to support the project
+
+If this project helps you screen a rental deal, consider starring the repository
+on GitHub and sharing it with other real estate or Python learners.
